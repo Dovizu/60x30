@@ -1,0 +1,8 @@
+paths:
+  static: ''
+  uploads: uploads
+timezone: Asia/Tokyo
+markdown:
+  engine: commonmark
+  options:
+    html: true
